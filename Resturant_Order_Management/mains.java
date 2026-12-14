@@ -11,6 +11,9 @@ public class mains {
         orders.enqueue(new Order(102, "Amina", "Pizza", 8.00));
         orders.enqueue(new Order(103, "Ali", "Pasta", 6.00));
 
+        Scanner input = new Scanner(System.in);
+        int choose;
+
         do {
 //        System.out.println("Which action do you need: ");
             System.out.println("1. Display All orders: ");
